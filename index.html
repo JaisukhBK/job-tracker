@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jaisukh | Job Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <header>
+      <h1>Jaisukh's Job Tracker</h1>
+      <p>Data / Business Analyst Roles · 2026</p>
+    </header>
+
+    <main>
+      <section class="stats">
+        <div class="card">
+          <span class="number">4</span>
+          <span class="label">Applied</span>
+        </div>
+        <div class="card">
+          <span class="number">2</span>
+          <span class="label">Interviews</span>
+        </div>
+        <div class="card">
+          <span class="number">1</span>
+          <span class="label">Offers</span>
+        </div>
+        <div class="card">
+          <span class="number">5</span>
+          <span class="label">Rejected</span>
+          </div>
+      </section>
+    </main>
+    <section class="jobs-section">
+        <div class="section-header">
+          <h2>Applications</h2>
+          <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="Applied">Applied</button>
+            <button class="filter-btn" data-filter="Screening">Screening</button>
+            <button class="filter-btn" data-filter="Interview">Interview</button>
+            <button class="filter-btn" data-filter="Rejected">Rejected</button>
+          </div>
+        </div>
+
+        <table class="jobs-table">
+            <input 
+  type="text" 
+  id="searchBox" 
+  placeholder="Search company or role..." 
+/>
+          <thead>
+            <tr>
+              <th>Company</th>
+              <th>Role</th>
+              <th>Type</th>
+              <th>Status</th>
+              <th>Date Applied</th>
+              <th>Follow-Up</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="company">Amazon</td>
+              <td>Business Analyst Intern</td>
+              <td><span class="badge blue">Internship</span></td>
+              <td><span class="badge-status applied">Applied</span></td>
+              <td>2026-02-15</td>
+              <td>2026-02-22</td>
+            </tr>
+            <tr>
+              <td class="company">Google</td>
+              <td>Data Analyst Intern</td>
+              <td><span class="badge blue">Internship</span></td>
+              <td><span class="badge-status screening">Screening</span></td>
+              <td>2026-02-17</td>
+              <td>2026-02-24</td>
+            </tr>
+            <tr>
+              <td class="company">Pfizer</td>
+              <td>Business Analyst – Data & Analytics</td>
+              <td><span class="badge purple">Full-Time</span></td>
+              <td><span class="badge-status interview">Interview</span></td>
+              <td>2026-02-13</td>
+              <td>2026-02-23</td>
+            </tr>
+            <tr>
+              <td class="company">Deloitte</td>
+              <td>Data Analyst Intern</td>
+              <td><span class="badge blue">Internship</span></td>
+              <td><span class="badge-status rejected">Rejected</span></td>
+              <td>2026-02-10</td>
+              <td>—</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+      <script src="script.js"></script>
+  </body>
+</html>
